@@ -1,0 +1,3 @@
+segment,members,avg_flights,avg_clv,avg_recency,avg_consistency,avg_redemption,avg_churn_prob,churn_rate,segment_name
+0,13529,23.032,7939.157,1.828,0.538,0.019,0.151,0.067,Consistent Travelers
+1,3208,0.425,8198.66,23.285,0.01,0.002,0.765,0.577,At-Risk High Value

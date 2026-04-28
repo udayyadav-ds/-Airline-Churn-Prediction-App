@@ -1,0 +1,23 @@
+artifact_path: file:c:/Users/HP/airline-loyalty/notebooks/mlruns/1/models/m-812b5901b6db4ca89391765ebf8ddd04/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-812b5901b6db4ca89391765ebf8ddd04
+model_size_bytes: 584454
+model_uuid: m-812b5901b6db4ca89391765ebf8ddd04
+prompts: null
+run_id: a0c9354dea6c4292817cc595eab41726
+utc_time_created: '2026-04-28 09:02:37.732744'
