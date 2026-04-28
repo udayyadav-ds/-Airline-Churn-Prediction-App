@@ -1,16 +1,11 @@
+@"
+data/raw/
+data/processed/
+models/
+mlruns/
 __pycache__/
 *.pyc
 .env
-.venv
-
-# data (avoid large files)
-data/
-
-# notebooks
+*.pkl
 *.ipynb_checkpoints
-
-# OS
-.DS_Store
-
-# logs
-*.log
+"@ | Set-Content .gitignore
